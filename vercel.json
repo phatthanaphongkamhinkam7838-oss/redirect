@@ -2,7 +2,7 @@
   "redirects": [
     {
       "source": "/codex",
-      "destination": "https://github.com/vita8it/Xynapse/releases/latest/download/main.luau",
+      "destination": "https://raw.githubusercontent.com/vita8it/Xynapse/main/main.luau",
       "permanent": true
     }
   ]
